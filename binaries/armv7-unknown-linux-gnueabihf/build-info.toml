@@ -1,9 +1,9 @@
 schema_version = 0
 kind = "core-binaries"
-evo_core_tag = "v0.1.13.9"
+evo_core_tag = "v0.1.13.10"
 target = "armv7-unknown-linux-gnueabihf"
 binaries = ["evo", "evo-plugin-tool"]
-built_at = "2026-12-16T06:10:48Z"
+built_at = "2026-12-19T10:35:29Z"
 publisher = "org.evoframework.core"
 
 [[auxiliary]]
